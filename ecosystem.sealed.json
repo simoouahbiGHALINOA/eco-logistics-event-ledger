@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-logistics-event-ledger",
+  "iv": "lwdHux1M0lZdxHLN",
+  "authTag": "jdh58kUlrKOoQ2RVMOvNlw",
+  "ciphertext": "CV-GOZ19htPqPKCffGqwBrJTSvnVc6oQrFLpwHihmDGXvqxRiIrbM5gpT3JTNXgdxp9bnsxT5pS-ywXHrAvpaNJFfI6yN2c-J6hQkR8kDO6vSJUefRdh0kvwPt-3DCsft23xDS7iu5usyDwidDph6565EamEfy7kqd76jluannZR1BbQ3IAFrD4RwGnvjr4PQi15NuZBF0xvUExe5kd9OmGFT1NoLS1vSJbA_wlCVYAVoI5VO-YJn0Qytwn9JB1TDmMlR1R8Dxm31wZDMCxQhp7gc6_7lXL1UPBVFSDAXUlAPWUnyYdAKIQzCqRLO9DpC1vzaI-MaBpr0vZ-3Vn8ZkGi8GaFIVlxEVDeVL7d6Ifa47HC-vsDSoklR4eOS7OqjT7RHoH597XTbqJslgidFT8KJgvAX4FpUtMZur_Yet3LWksRa7CV2C_dcykp66pEQj_lsBhAO12catq0AbaoHOjjk6YNCYUawz7Mz19WNvLx4aZII5Fu9wu-qJ9TJ7_giMjF93kZbwAvQq_VLYtjKgaiNO994TwKEKXZf-Au35ZWshQq5PRiYVmfBwsfi8bdvsXwewishO5yXtW1YkVyLc5mKfEGQwcS-lup8M4DjvJ2fYojpIz5wtLC-YI75lOy66PbkSPTDbFeiLTX0RKLmOI-a5BBn_bnPkF7Ec3uJ6wRFe5cHQLaSccpeNR90BB7ugzF4ztSWvKz0zyoP5pEDFVRrxkAcVc59XlT8o93A3leYWOuKAFqRuEQYvKhja_AJV4Ojg",
+  "encryptedAt": "2026-12-11T09:06:40.669Z"
+}
