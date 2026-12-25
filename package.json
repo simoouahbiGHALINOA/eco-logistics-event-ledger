@@ -1,5 +1,5 @@
 {
-  "name": "eco-logistics-event-ledger",
+  "name": "@eco/logistics-event-ledger",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
